@@ -49,4 +49,4 @@ Each repo runs its own issue tracker; the profiler's `ROADMAP.md` is its source 
 
 ## Community
 
-[Discord](https://discord.gg/5aprtMSyR) · [Telegram](https://t.me/+Gflo5jZStw1jMjE0)
+[Discord](https://discord.gg/5aprtMSyR) · [Telegram](https://t.me/+Gflo5jZStw1jMjE0) · [X](https://x.com/tollcraft_dev)
